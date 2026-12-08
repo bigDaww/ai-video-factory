@@ -1,0 +1,23 @@
+name: Source and offline tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: '**/requirements*.txt'
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install Python dependencies
+        run: python -m pip install -r video-factory-app/requirements-dev.txt -r voiceover-factory/requirements-dev.txt -r ai-video-factory/requirements-dev.txt
+      - name: Check publication and run mocked suites
+        run: python tools/run_checks.py

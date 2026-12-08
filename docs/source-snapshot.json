@@ -1,0 +1,25 @@
+{
+  "snapshot_date": "2026-12-08",
+  "source_files": 100,
+  "includes": [
+    "desktop application",
+    "resumable pipeline",
+    "voiceover factory",
+    "Modal provider",
+    "TBDub and LTX experiments",
+    "SyncNet evaluation helpers",
+    "original tests"
+  ],
+  "excludes": [
+    "credentials",
+    "production channels and scripts",
+    "generated audio and video",
+    "private databases and ledgers",
+    "installed dependencies",
+    "model weights",
+    "downloaded upstream repositories",
+    "migration archives",
+    "chat handover files"
+  ],
+  "production_source_modified": false
+}

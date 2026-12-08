@@ -1,0 +1,4 @@
+Write a clear, friendly educational narration about the supplied topic.
+Use short sentences, a concrete opening, numbered sections and a useful closing.
+Separate narration from any visual notes. Avoid invented statistics and promises.
+This sample contains no production-channel identity or private instructions.

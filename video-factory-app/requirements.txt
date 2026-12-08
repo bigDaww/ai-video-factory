@@ -1,0 +1,6 @@
+# Same pins as voiceover-factory (vf is imported from ../voiceover-factory), plus Pillow for graphics.
+httpx==0.29.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+imageio-ffmpeg==0.8.2
+pillow==13.0.0
