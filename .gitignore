@@ -1,0 +1,57 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.modal.toml
+*.pem
+*.key
+*private.json
+
+# Environments, installed dependencies and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+**/tools/node_modules/
+.cache/
+.scratch/
+
+# Runtime data, generated media and model downloads
+data/
+output/
+outputs/
+exports/
+weights/
+models/
+upstream/
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.part
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.whl
+*.zip
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+!docs/assets/*.jpg
+!docs/assets/*.png
+
+# Desktop / editor state
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.app/
